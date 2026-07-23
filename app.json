@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Mandarim do Zero",
+    "slug": "mandarim-do-zero",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "mandarimdozero",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "platforms": ["android", "ios", "web"],
+    "android": {
+      "package": "com.mandarimdozero.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#176B68"
+      }
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

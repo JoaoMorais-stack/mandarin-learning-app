@@ -1,0 +1,647 @@
+[
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-greeting.png",
+    "notes": "Saudacao com balao ni hao.",
+    "sheet": "emocoes",
+    "size": [
+      290,
+      277
+    ],
+    "transparent_ratio": 0.4815
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-happy-01.png",
+    "notes": "Feliz celebrando.",
+    "sheet": "emocoes",
+    "size": [
+      289,
+      288
+    ],
+    "transparent_ratio": 0.4961
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-happy-02.png",
+    "notes": "Dizendo ola.",
+    "sheet": "extra",
+    "size": [
+      272,
+      260
+    ],
+    "transparent_ratio": 0.4874
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-celebrating.png",
+    "notes": "Conquista alcancada.",
+    "sheet": "extra",
+    "size": [
+      294,
+      280
+    ],
+    "transparent_ratio": 0.5797
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-proud.png",
+    "notes": "Orgulhoso/vitorioso.",
+    "sheet": "emocoes",
+    "size": [
+      282,
+      266
+    ],
+    "transparent_ratio": 0.4392
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-sad.png",
+    "notes": "Triste/desanimado.",
+    "sheet": "emocoes",
+    "size": [
+      247,
+      275
+    ],
+    "transparent_ratio": 0.4519
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-thinking.png",
+    "notes": "Pensando com pergunta.",
+    "sheet": "emocoes",
+    "size": [
+      237,
+      259
+    ],
+    "transparent_ratio": 0.4343
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-sleeping.png",
+    "notes": "Descansando.",
+    "sheet": "emocoes",
+    "size": [
+      287,
+      223
+    ],
+    "transparent_ratio": 0.4732
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-teaching-board.png",
+    "notes": "Guiando a licao no quadro.",
+    "sheet": "extra",
+    "size": [
+      318,
+      247
+    ],
+    "transparent_ratio": 0.2304
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-teaching-scroll.png",
+    "notes": "Ensinando com pergaminho.",
+    "sheet": "emocoes",
+    "size": [
+      296,
+      293
+    ],
+    "transparent_ratio": 0.3923
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-review.png",
+    "notes": "Estudando guia/pergaminho.",
+    "sheet": "extra",
+    "size": [
+      250,
+      250
+    ],
+    "transparent_ratio": 0.3284
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-flashcards.png",
+    "notes": "Apresentando vocabulario.",
+    "sheet": "extra",
+    "size": [
+      263,
+      244
+    ],
+    "transparent_ratio": 0.402
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-quiz-success.png",
+    "notes": "Correto com check.",
+    "sheet": "contextos",
+    "size": [
+      170,
+      150
+    ],
+    "transparent_ratio": 0.36
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-quiz-error.png",
+    "notes": "Quase la/erro de quiz.",
+    "sheet": "contextos",
+    "size": [
+      173,
+      153
+    ],
+    "transparent_ratio": 0.4536
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-quiz-encourage.png",
+    "notes": "Incentivo depois do erro.",
+    "sheet": "contextos",
+    "size": [
+      165,
+      157
+    ],
+    "transparent_ratio": 0.3823
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-encouraging.png",
+    "notes": "Voce consegue.",
+    "sheet": "extra",
+    "size": [
+      307,
+      267
+    ],
+    "transparent_ratio": 0.4441
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-eating-lamian.png",
+    "notes": "Comendo lamian.",
+    "sheet": "emocoes",
+    "size": [
+      230,
+      268
+    ],
+    "transparent_ratio": 0.3845
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-tea.png",
+    "notes": "Cha e serenidade.",
+    "sheet": "cultura",
+    "size": [
+      272,
+      233
+    ],
+    "transparent_ratio": 0.4245
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-culture-flag.png",
+    "notes": "Bandeira da China.",
+    "sheet": "cultura",
+    "size": [
+      280,
+      286
+    ],
+    "transparent_ratio": 0.4627
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-lantern.png",
+    "notes": "Festival das lanternas.",
+    "sheet": "cultura",
+    "size": [
+      298,
+      275
+    ],
+    "transparent_ratio": 0.4555
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-calligraphy.png",
+    "notes": "Caligrafia.",
+    "sheet": "cultura",
+    "size": [
+      278,
+      255
+    ],
+    "transparent_ratio": 0.4958
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-great-wall.png",
+    "notes": "Grande Muralha.",
+    "sheet": "cultura",
+    "size": [
+      295,
+      280
+    ],
+    "transparent_ratio": 0.263
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-tones.png",
+    "notes": "Tons do mandarim.",
+    "sheet": "cultura",
+    "size": [
+      270,
+      292
+    ],
+    "transparent_ratio": 0.4883
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-hanzi.png",
+    "notes": "Aprendendo hanzi.",
+    "sheet": "cultura",
+    "size": [
+      280,
+      257
+    ],
+    "transparent_ratio": 0.494
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-vocabulary.png",
+    "notes": "Cartao de vocabulario.",
+    "sheet": "extra",
+    "size": [
+      263,
+      244
+    ],
+    "transparent_ratio": 0.402
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-home-map.png",
+    "notes": "Jornada no mapa.",
+    "sheet": "contextos",
+    "size": [
+      197,
+      147
+    ],
+    "transparent_ratio": 0.4237
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-home-next-lesson.png",
+    "notes": "Proxima licao no quadro.",
+    "sheet": "contextos",
+    "size": [
+      259,
+      154
+    ],
+    "transparent_ratio": 0.3135
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-home-review.png",
+    "notes": "Revisoes pendentes.",
+    "sheet": "contextos",
+    "size": [
+      162,
+      160
+    ],
+    "transparent_ratio": 0.3997
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-home-proud.png",
+    "notes": "Home progresso bom.",
+    "sheet": "contextos",
+    "size": [
+      199,
+      167
+    ],
+    "transparent_ratio": 0.4561
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-home-heart.png",
+    "notes": "Continue assim.",
+    "sheet": "contextos",
+    "size": [
+      135,
+      170
+    ],
+    "transparent_ratio": 0.3731
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-home-return.png",
+    "notes": "Voltar a estudar.",
+    "sheet": "contextos",
+    "size": [
+      228,
+      167
+    ],
+    "transparent_ratio": 0.4802
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-morning.png",
+    "notes": "Bom dia.",
+    "sheet": "contextos",
+    "size": [
+      203,
+      162
+    ],
+    "transparent_ratio": 0.4455
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-tea-focus.png",
+    "notes": "Hora do foco.",
+    "sheet": "contextos",
+    "size": [
+      176,
+      153
+    ],
+    "transparent_ratio": 0.3658
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-night-study.png",
+    "notes": "Boa noite bons estudos.",
+    "sheet": "contextos",
+    "size": [
+      224,
+      179
+    ],
+    "transparent_ratio": 0.4914
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-review-done.png",
+    "notes": "Exploracao concluida.",
+    "sheet": "contextos",
+    "size": [
+      230,
+      158
+    ],
+    "transparent_ratio": 0.549
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-festival.png",
+    "notes": "Celebracao cultural.",
+    "sheet": "cultura",
+    "size": [
+      270,
+      287
+    ],
+    "transparent_ratio": 0.506
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-red-envelope.png",
+    "notes": "Boa sorte.",
+    "sheet": "cultura",
+    "size": [
+      250,
+      279
+    ],
+    "transparent_ratio": 0.4408
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-mooncake.png",
+    "notes": "Festival do meio do outono.",
+    "sheet": "cultura",
+    "size": [
+      283,
+      261
+    ],
+    "transparent_ratio": 0.4761
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-welcome.png",
+    "notes": "Abrir app/boas-vindas.",
+    "sheet": "contextos",
+    "size": [
+      220,
+      148
+    ],
+    "transparent_ratio": 0.4674
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-culture-wise.png",
+    "notes": "Estudioso e sabio.",
+    "sheet": "extra",
+    "size": [
+      285,
+      272
+    ],
+    "transparent_ratio": 0.4278
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-ready.png",
+    "notes": "Pronto para aprender.",
+    "sheet": "contextos",
+    "size": [
+      192,
+      160
+    ],
+    "transparent_ratio": 0.4916
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-star.png",
+    "notes": "Incrivel com estrela.",
+    "sheet": "contextos",
+    "size": [
+      184,
+      165
+    ],
+    "transparent_ratio": 0.3781
+  },
+  {
+    "approved": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "file": "longzi-trophy.png",
+    "notes": "Conquista com trofeu.",
+    "sheet": "contextos",
+    "size": [
+      180,
+      165
+    ],
+    "transparent_ratio": 0.3707
+  }
+]
